@@ -12,7 +12,7 @@
 class Solution {
 public:
     bool isSymmetric(TreeNode* root) {
-        return(root==NULL||helper(root->left,root->right));
+        return(helper(root->left,root->right));
         
     }
     bool helper(TreeNode*left,TreeNode*right){
